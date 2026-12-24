@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sf-compressorのダウンロード</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/static-166/sf-compressor@main/icon.ico" type="image/x-icon">
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "SoftwareApplication",
+            "name": "sf-compressor",
+            "operatingSystem": "Windows",
+            "applicationCategory": "UtilitiesApplication",
+            "downloadUrl": "https://github.com/static-166/sf-compressor/releases/download/release/sf-compressor-setup-win-x64-v1.0.0.exe",
+            "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "JPY"
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Noto Sans JP', sans-serif; }
+        button {
+            width: 125px;
+            height: 35px;
+            border: none;
+            outline: none;
+            background-color: rgb(48, 133, 214);
+            color: rgb(255, 255, 255);
+            transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+            border-radius: 8px;
+            margin: 8px;
+        }
+        button:active {
+            transform: scale(1.1);
+        }
+        .chm {
+            height: 40px;
+        }
+    </style>
+</head>
+<body>
+    <h1>sf-compressorのダウンロード</h1>
+    <button type="button" class="main">ダウンロード</button>
+    <br>
+    <button type="button" class="chm">ヘルプ（chm）をダウンロード</button>
+    <p>x64しかない理由: x86はWindows Defenderの影響で作れない。ARM64は普通に使わないしだるいから。</p>
+    <script>
+        const main = document.querySelector('.main');
+        const chm = document.querySelector('.chm');
+        const url = {
+            main: 'https://github.com/static-166/sf-compressor/releases/download/release/sf-compressor-setup-win-x64-v1.0.0.exe',
+            chm: 'https://github.com/static-166/sf-compressor/releases/download/release/sf-compressor.chm'
+        };
+        main.addEventListener('click', () => { location.assign(url.main); });
+        chm.addEventListener('click', () => { location.assign(url.chm); });
+    </script>
+</body>
+</html>
